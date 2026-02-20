@@ -4,6 +4,8 @@ A comprehensive [Claude Code](https://claude.ai/claude-code) skill for building 
 
 ## What's Included
 
+### Core Electrobun Guides
+
 | File | Description |
 |------|-------------|
 | `SKILL.md` | Main skill entry point — project structure, RPC patterns, core rules |
@@ -14,6 +16,17 @@ A comprehensive [Claude Code](https://claude.ai/claude-code) skill for building 
 | `websockets-realtime.md` | Market data streaming, reconnection, local API server, tick aggregation, connection monitoring |
 | `storage.md` | SQLite setup (WAL mode), schema migrations, prepared queries, OHLC caching, config management |
 | `performance.md` | Object pools, throttled broadcasting, ring buffers, virtual scrolling, memory monitoring |
+
+### OpenAlgo Migration & Advanced Features
+
+| File | Description |
+|------|-------------|
+| `openalgo-migration.md` | Full OpenAlgo → Electrobun migration guide with architecture mapping, RPC schema, 5-phase plan |
+| `broker-plugin-system.md` | 29-broker plugin architecture, plugin registry, symbol mapping database, Zerodha example |
+| `options-analytics.md` | Black-Scholes Greeks, implied volatility, max pain, put-call ratio, GEX, straddle pricing |
+| `strategy-execution.md` | Python strategy subprocess execution, visual flow engine, webhooks, action center, Telegram, market calendar |
+| `sandbox-paper-trading.md` | Paper trading engine, virtual capital management, margin simulation, live/sandbox order routing |
+| `monitoring-logging.md` | Structured logging, API traffic tracking, latency percentiles, health checks, system metrics |
 
 ## Installation
 

@@ -21,6 +21,14 @@ For detailed guides on specific topics, see:
 - [storage.md](storage.md) - SQLite, time-series data, trade logging, caching
 - [performance.md](performance.md) - Memory efficiency, GC tuning, data streaming, profiling
 
+### OpenAlgo Migration & Advanced Features
+- [openalgo-migration.md](openalgo-migration.md) - Full OpenAlgo → Electrobun migration guide, RPC schema, phased plan
+- [broker-plugin-system.md](broker-plugin-system.md) - 29-broker plugin architecture, registry, symbol mapping
+- [options-analytics.md](options-analytics.md) - Greeks (Black-Scholes), IV, max pain, PCR, GEX, straddle pricing
+- [strategy-execution.md](strategy-execution.md) - Python strategy subprocess, flow engine, webhooks, action center, Telegram, market calendar
+- [sandbox-paper-trading.md](sandbox-paper-trading.md) - Paper trading engine, virtual capital, margin simulation, order routing
+- [monitoring-logging.md](monitoring-logging.md) - Structured logging, traffic tracking, latency monitoring, health checks, system metrics
+
 ## Core Principles
 
 1. **Bun is the backend** - All sensitive logic (broker keys, order execution, DB access) runs in the Bun main process. The webview is ONLY for UI rendering.
